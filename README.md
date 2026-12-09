@@ -45,7 +45,7 @@ int main() {
 ```
 
 ## OUTPUT
-![alt text](imgs/forkcheck.png)
+<img width="920" height="202" alt="image" src="https://github.com/user-attachments/assets/6a2ac6a8-520b-4518-ace6-b8c8bfdb131c" />
 
 
 
@@ -96,7 +96,7 @@ int main() {
 ```
 
 ## OUTPUT
-![alt text](imgs/execcheck.png)
+<img width="938" height="440" alt="image" src="https://github.com/user-attachments/assets/06e88e19-d903-4358-962c-67209bb3be97" />
 
 
 # RESULT:
